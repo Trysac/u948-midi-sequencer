@@ -14,7 +14,7 @@
 | vcpkg (manifest mode) | `builtin-baseline` pins every port, an exact override pins each direct dependency, CMake finds them through the toolchain file. |
 | Semgrep CE + OSV | The factory's own rules; OSV advisories over each port's upstream release (git tag) and over the repository. |
 | gitleaks | Secret scanning locally and in CI. |
-| GitHub Actions + Dependabot | Thin CI wrapper over the local gates; weekly updates of the vcpkg baseline. |
+| GitHub Actions | Thin CI wrapper over the local gates. |
 
 ## Discarded
 
