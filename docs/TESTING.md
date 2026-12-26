@@ -9,5 +9,3 @@
   - **Builder**: Tests `make_note` and `append_absolute` for building valid tracks from scratch.
   - **Errors**: Exhaustively tests the `MidiError` codes (`not_midi`, `truncated`, `missing_status`, `too_many_events`, `input_too_large`, etc.).
   - **Property**: Uses Catch2 generators to run random valid event lists, ensuring `write(read(bytes)) == bytes`.
-- `tests/text_test.cpp` & `tests/text_properties_test.cpp`:
-  - Validates `normalize` functionality: trimming whitespace, case-folding, and rejecting blank input. Uses property tests to verify idempotence and output formatting.
